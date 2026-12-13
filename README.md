@@ -34,8 +34,8 @@ with the files it lists. A pack maker builds both for one game version (1.0.2.1)
   **`VIda-R34-1.0.zip`** (the car alone) and unzip it into `cars\` as above.
   (`VIda-LARP-R34-1.0.zip` is a whole VIda LARP build with the car; you don't
   need it for this mod.)
-- Packs made for VIda LARP's `LARP_RPF_PATCH` or Vertex's car loader use the
-  same format and work here too.
+- Packs made for VIda LARP's `LARP_RPF_PATCH` use the same format and work
+  here too.
 
 Making your own pack is a modding job, not a setting: the new car has to be
 fitted to an existing car's skeleton and packed into files the exact size of
@@ -51,7 +51,7 @@ and the first reads it replaced).
 
 ## patches.txt (for pack makers)
 One read per line, tab-separated (the same format as VIda LARP's
-LARP_RPF_PATCH and Vertex's built-in loader):
+LARP_RPF_PATCH):
 
     <archive>	<offset in hex>	<size in bytes>	<replacement file>
     levels.rpf	0x1131b2a010	917504	car\sultan_lo_cpu0_sti.bin

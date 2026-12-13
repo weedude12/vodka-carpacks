@@ -3,8 +3,7 @@
  * as a mod in its mods\ folder. No change to vodka.exe.
  *
  * The manifest format and the matching are VIda LARP 1.3's LARP_RPF_PATCH
- * (Zelbrad, GPL-3.0, github.com/Zelbrad/VIda-R34), the same as VIctory's /
- * Vertex's built-in loader. This file is GPL-3.0-or-later.
+ * (Zelbrad, GPL-3.0, github.com/Zelbrad/VIda-R34). This file is GPL-3.0-or-later.
  *
  * How it works:
  *  - VODKA loads this DLL before it maps the game. A worker thread waits for
