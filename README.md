@@ -14,8 +14,8 @@ game's files on disk are never touched.
 1. Put VODKA-CarPacks.dll in the "mods" folder beside vodka.exe (make the
    folder if it isn't there).
 2. Put each car pack in its own folder under "cars" beside vodka.exe:
-     cars\<pack name>\patches.txt
-     cars\<pack name>\...the files patches.txt lists
+   - `cars\<pack name>\patches.txt`
+   - `cars\<pack name>\` ...the files patches.txt lists
 3. Start the game as usual.
 
 To turn a pack off, rename its folder so it starts with _ or -
@@ -29,14 +29,13 @@ One read per line, tab-separated (the same format as VIda LARP's
 LARP_RPF_PATCH and Vertex's built-in loader):
 
     <archive>	<offset in hex>	<size in bytes>	<replacement file>
-
-  levels.rpf	0x1131b2a010	917504	car\sultan_lo_cpu0_sti.bin
+    levels.rpf	0x1131b2a010	917504	car\sultan_lo_cpu0_sti.bin
 
 - archive: the end of the archive's file name (levels.rpf).
 - offset/size: the read the game makes. For a compressed read, the size is
   the size once decompressed.
 - replacement file: relative to the pack's folder (or a full path). It must
-  be exactly <size> bytes; if not, the original bytes are used and the log
+  be exactly `<size>` bytes; if not, the original bytes are used and the log
   says so.
 - Lines starting with # are comments.
 
