@@ -1,10 +1,16 @@
 # VODKA-CarPacks
 
-
 Car packs for a stock VODKA, as a mod. No changes to vodka.exe, and the
 game's files on disk are never touched.
 
 ## Install
+
+> **This is a loader, not a converter.** You can't drop in any car model: it
+> only loads car packs that were already built for the game, as a `patches.txt`
+> plus replacement files the exact size of the game's own. Each pack replaces an
+> existing car. For an example of a ready-made pack, see Zelbrad's
+> [VIda-R34](https://github.com/Zelbrad/VIda-R34) (an R34 on the '90 Elegy).
+
 1. Put VODKA-CarPacks.dll in the "mods" folder beside vodka.exe (make the
    folder if it isn't there).
 2. Put each car pack in its own folder under "cars" beside vodka.exe:
