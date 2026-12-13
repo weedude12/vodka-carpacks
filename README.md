@@ -24,6 +24,12 @@ game's files on disk are never touched.
    ```
 3. Start the game as usual and spawn (or find) the car the pack replaces.
 
+To turn a pack off, rename its folder so it starts with _ or -
+(for example "_STI7-Sultan"). To turn the whole thing off, delete the DLL.
+
+What it writes: VODKA-CarPacks.log next to the DLL (which packs it read,
+and the first reads it replaced).
+
 ## Where do I get car packs?
 
 You don't write `patches.txt` yourself: **it comes with the pack**, together
@@ -42,12 +48,6 @@ fitted to an existing car's skeleton and packed into files the exact size of
 that car's own. Zelbrad's
 [GTA6_VEHICLE_MODDING_GUIDE.md](https://github.com/Zelbrad/VIda-R34/blob/main/GTA6_VEHICLE_MODDING_GUIDE.md)
 and the tools in that repo are the starting point.
-
-To turn a pack off, rename its folder so it starts with _ or -
-(for example "_STI7-Sultan"). To turn the whole thing off, delete the DLL.
-
-What it writes: VODKA-CarPacks.log next to the DLL (which packs it read,
-and the first reads it replaced).
 
 ## patches.txt (for pack makers)
 One read per line, tab-separated (the same format as VIda LARP's
