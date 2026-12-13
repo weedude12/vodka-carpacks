@@ -13,10 +13,35 @@ game's files on disk are never touched.
 
 1. Put VODKA-CarPacks.dll in the "mods" folder beside vodka.exe (make the
    folder if it isn't there).
-2. Put each car pack in its own folder under "cars" beside vodka.exe:
-   - `cars\<pack name>\patches.txt`
-   - `cars\<pack name>\` ...the files patches.txt lists
-3. Start the game as usual.
+2. Get a car pack and unzip it into a folder named "cars" beside vodka.exe, so
+   that each pack has its own folder with its `patches.txt` directly inside:
+
+   ```
+   vodka.exe
+   mods\VODKA-CarPacks.dll
+   cars\VIda-R34\patches.txt
+   cars\VIda-R34\car\...        (the pack's files)
+   ```
+3. Start the game as usual and spawn (or find) the car the pack replaces.
+
+## Where do I get car packs?
+
+You don't write `patches.txt` yourself: **it comes with the pack**, together
+with the files it lists. A pack maker builds both for one game version (1.0.2.1).
+
+- **VIda-R34** by Zelbrad: a Nissan Skyline GT-R R34 in place of the '90 Elegy.
+  On its [Releases page](https://github.com/Zelbrad/VIda-R34/releases), download
+  **`VIda-R34-1.0.zip`** (the car alone) and unzip it into `cars\` as above.
+  (`VIda-LARP-R34-1.0.zip` is a whole VIda LARP build with the car; you don't
+  need it for this mod.)
+- Packs made for VIda LARP's `LARP_RPF_PATCH` or Vertex's car loader use the
+  same format and work here too.
+
+Making your own pack is a modding job, not a setting: the new car has to be
+fitted to an existing car's skeleton and packed into files the exact size of
+that car's own. Zelbrad's
+[GTA6_VEHICLE_MODDING_GUIDE.md](https://github.com/Zelbrad/VIda-R34/blob/main/GTA6_VEHICLE_MODDING_GUIDE.md)
+and the tools in that repo are the starting point.
 
 To turn a pack off, rename its folder so it starts with _ or -
 (for example "_STI7-Sultan"). To turn the whole thing off, delete the DLL.
@@ -24,7 +49,7 @@ To turn a pack off, rename its folder so it starts with _ or -
 What it writes: VODKA-CarPacks.log next to the DLL (which packs it read,
 and the first reads it replaced).
 
-## patches.txt
+## patches.txt (for pack makers)
 One read per line, tab-separated (the same format as VIda LARP's
 LARP_RPF_PATCH and Vertex's built-in loader):
 
